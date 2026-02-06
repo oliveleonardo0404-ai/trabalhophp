@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3></h3>
+</body>
+</html>
+
+
+ $nome = ["Coca-cola R$11 QTD:30","Agua R$9.99 QTD:54","Guarana R$10.50 QTD:45"];
+        echo implode("<br>" ,$nome);
+
+
+
+
+        function pedir(){
+
+            if($this->itens == 1){// if para separar qual item a pessoa vai querer 
+        $this->total = 11 * $this->quantidade;
+        echo"<br> O cliente {$this->nome_cliente}";
+        echo"<br>Total:R$ {$this->total}";
+        echo"<h3>status:Enviado</h3>";
+        
+        }
+
+         elseif($this->itens == 2){// if para separar qual item a pessoa vai querer 
+        $this->total = 9.99 * $this->quantidade;
+        echo"<h3>  O cliente {$this->nome_cliente}<br></h3>";
+        echo"<h3>Total:R$ {$this->total}</h3>";
+        echo"<h3>status:Pago</h3>";
+        }
+
+         elseif($this->itens == 3){// if para separar qual item a pessoa vai querer 
+        $this->total = 10.50 * $this->quantidade;
+        echo"<h3> O cliente {$this->nome_cliente}</h3>";
+        echo"<h3>Total:R$ {$this->total} <h3>";
+        echo"<h3>status:Aberto</h3>";
+         }
+        
+    }
+}
